@@ -69,7 +69,7 @@ app.get('/health', (req, res) => {
 
 app.get('/time', (req, res) => {
     const d = new Date();
-    let time = d.getTime();
+    let time = d.toLocaleString();
     res.json({
         time: time
     });
