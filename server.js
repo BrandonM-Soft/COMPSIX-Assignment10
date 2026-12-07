@@ -67,6 +67,14 @@ app.get('/health', (req, res) => {
     });
 });
 
+app.get('/time', (req, res) => {
+    const d = new Date();
+    let time = d.getTime();
+    res.json({
+        time: time
+    })
+})
+
 // Root endpoint
 app.get('/', (req, res) => {
     res.json({
