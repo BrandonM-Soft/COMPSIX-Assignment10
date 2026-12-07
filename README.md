@@ -25,6 +25,7 @@ A REST API for managing tasks with user authentication, built with Node.js, Expr
 
 ### Utility
 - `GET /health` - Health check endpoint
+- `GET /time` - Current Date & Time
 - `GET /` - API information
 
 ## Local Development
