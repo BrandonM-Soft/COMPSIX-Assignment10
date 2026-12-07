@@ -72,7 +72,7 @@ app.get('/time', (req, res) => {
     let time = d.getTime();
     res.json({
         time: time
-    })
+    });
 })
 
 // Root endpoint
